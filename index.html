@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservation Economics | NPTEL Master Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Hide the sidebar for the master quiz mode */
+        .sidebar { display: none !important; }
+        .main-content { margin-left: 0 !important; width: 100% !important; }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar" style="text-align: center;">
+                <h1 id="header-title">Conservation Economics Master Quiz</h1>
+            </header>
+
+            <div class="content-wrapper">
+                
+                <!-- Start View -->
+                <div id="start-view" class="view-section active">
+                    <div class="hero-card glassmorphism">
+                        <h2>Loading Quiz Data...</h2>
+                    </div>
+                </div>
+
+                <!-- Quiz Info View -->
+                <div id="quiz-info-view" class="view-section hidden">
+                    <div class="hero-card glassmorphism">
+                        <h2 id="quiz-week-title">120 Question Challenge</h2>
+                        <p>All questions are randomized. Test your overall knowledge!</p>
+                        <button id="start-btn" class="primary-btn pulse">Start Master Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Quiz View -->
+                <div id="quiz-view" class="view-section hidden">
+                    <div class="quiz-header">
+                        <div class="question-progress">Question <span id="current-q-num">1</span> of <span id="total-q-num">120</span></div>
+                        <div class="progress-bar-container">
+                            <div id="progress-bar" class="progress-bar"></div>
+                        </div>
+                    </div>
+
+                    <div class="question-card glassmorphism">
+                        <h3 id="question-text">Question Text Goes Here?</h3>
+                        <div id="options-container" class="options-container">
+                            <!-- Options will be injected here -->
+                        </div>
+                        <div class="action-row">
+                            <button id="next-btn" class="primary-btn" disabled>Next Question</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results View -->
+                <div id="result-view" class="view-section hidden">
+                    <div class="result-card glassmorphism text-center">
+                        <h2>Master Quiz Completed!</h2>
+                        <div class="score-circle">
+                            <span id="score-text">0/120</span>
+                        </div>
+                        <p id="feedback-text" class="feedback">Great job!</p>
+                        <button id="restart-btn" class="secondary-btn">Retry Master Quiz</button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
